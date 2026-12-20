@@ -13,3 +13,14 @@ Add the `bug-reporter.js` script to your AzuraCast custom branding or frontend a
 
 ## License
 MIT License - see the LICENSE file for details.
+
+## Support the creator
+
+If you find this project useful and would like to support independent development by MAC TITAN (Rahmaan Herman), voluntary support is appreciated.
+
+- [Support MAC via Cash App — $MacTitan74](https://cash.app/$MacTitan74)
+- Sharing the project, reporting issues, and contributing improvements are also welcome.
+
+Financial support is entirely optional and does not change the project's license or access terms.
+
+This support link is for the creator of this independent bug-reporting widget, not the AzuraCast project.
